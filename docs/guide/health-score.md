@@ -32,8 +32,8 @@ The Health Score is the equal-weight mean of every active axis (axes with `oppor
 Are colors, spacing, typography, radii, shadows pulled from design tokens — or hardcoded? Are token files well-described and DTCG-conformant so agents can read them?
 
 Rules on this axis:
-- [`tokens/no-hardcoded-color`](./rules/tokens-no-hardcoded-color.md)
-- [`tokens/no-hardcoded-spacing`](./rules/tokens-no-hardcoded-spacing.md)
+- [`tokens/no-hardcoded-color`](../rules/tokens-no-hardcoded-color.md)
+- [`tokens/no-hardcoded-spacing`](../rules/tokens-no-hardcoded-spacing.md)
 - `tokens/dtcg-conformance`
 - `tokens/description-coverage`
 
@@ -42,23 +42,23 @@ Rules on this axis:
 Are accessibility essentials present? Alt text, labels, ARIA, semantic HTML.
 
 Rules on this axis:
-- [`a11y/essentials`](./rules/a11y-essentials.md) — wraps `eslint-plugin-jsx-a11y`.
+- [`a11y/essentials`](../rules/a11y-essentials.md) — wraps `eslint-plugin-jsx-a11y`.
 
 ### Components
 
 Are reusable components used (or are native HTML elements re-implemented), and are component / hook names predictable enough for humans and agents?
 
 Rules on this axis:
-- [`components/no-native-shadows`](./rules/components-shadow-native.md)
-- [`naming/component-pascalcase`](./rules/naming-component-pascalcase.md)
-- [`naming/hook-prefix`](./rules/naming-hook-prefix.md)
+- [`components/no-native-shadows`](../rules/components-shadow-native.md)
+- [`naming/component-pascalcase`](../rules/naming-component-pascalcase.md)
+- [`naming/hook-prefix`](../rules/naming-hook-prefix.md)
 
 ### Stories / documentation in code
 
 Does each component have a corresponding Storybook story (or alternative documentation)?
 
 Rules on this axis:
-- [`stories/coverage`](./rules/storybook-coverage.md)
+- [`stories/coverage`](../rules/storybook-coverage.md)
 
 ### AI surface
 
@@ -136,7 +136,7 @@ Lyse ships **12 deterministic static rules across 5 axes**. Default audits are s
 | Stories | `stories/coverage` | Storybook or alternative documentation per component |
 | AI surface | `ai-surface/agents-md-quality`, `ai-surface/component-manifest-json`, `ai-surface/ds-index-exported` | Machine-readable signals coding agents rely on |
 
-Each rule contributes 1 sub-axis to the reliability catalogue (12 sub-axes total). The full catalogue lives at [`docs/sub-axes.md`](./sub-axes.md); promotion to `stable` requires N ≥ 30 hand-labelled samples + Wilson 95 % LB ≥ 0.90 on recall.
+Each rule contributes 1 sub-axis to the reliability catalogue (12 sub-axes total). The full catalogue lives at [`docs/architecture/sub-axes.md`](../architecture/sub-axes.md); promotion to `stable` requires N ≥ 30 hand-labelled samples + Wilson 95 % LB ≥ 0.90 on recall.
 
 Known limitations:
 
@@ -158,8 +158,8 @@ You can run `lyse audit --format=json` in a cron job and append to a CSV to trac
 
 ## See also
 
-- [Rules index](./rules/) — the 12 deterministic static rules that compose the audit.
+- [Rules index](../rules/) — the 12 deterministic static rules that compose the audit.
 - [Configuration](./configuration.md) — disable rules, override severities.
-- [Reliability](./reliability.md) — reliability pillars + version-pinned scoring.
-- [Calibration](./calibration.md) — calibration corpus and methodology.
+- [Reliability](../architecture/reliability.md) — reliability pillars + version-pinned scoring.
+- [Calibration](../architecture/calibration.md) — calibration corpus and methodology.
 - [FAQ](./faq.md) — common questions about the score.

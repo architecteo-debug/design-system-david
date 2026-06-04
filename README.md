@@ -91,7 +91,7 @@ finalScore = equal-weight mean of axisScore across active axes
 tier       = scoreToTier(finalScore)
 ```
 
-Equal axis weights (1/N for N active axes). K is calibrated on a public 8-repo corpus (currently K=0). Formula and edge cases in [`docs/health-score.md`](./docs/health-score.md). Per-rule documentation lives in [`docs/rules/`](./docs/rules/).
+Equal axis weights (1/N for N active axes). K is calibrated on a public 8-repo corpus (currently K=0). Formula and edge cases in [`docs/guide/health-score.md`](./docs/guide/health-score.md). Per-rule documentation lives in [`docs/rules/`](./docs/rules/).
 
 ### What the audit measures
 
@@ -151,7 +151,7 @@ license. See [`LICENSE`](./LICENSE) and [`COMMERCIAL.md`](./COMMERCIAL.md).
 
 ## Privacy
 
-Telemetry is **opt-in only**. The CLI shows a one-time prompt on first audit (default declines, audit runs identically either way). For the full GDPR Arts. 13–14 notice, see [`PRIVACY.md`](./PRIVACY.md). For the narrower disclosure covering interactive feedback telemetry (`lyse audit --interactive`, `lyse feedback --missed`), see [`docs/privacy.md`](./docs/privacy.md).
+Telemetry is **opt-in only**. The CLI shows a one-time prompt on first audit (default declines, audit runs identically either way). For the full GDPR Arts. 13–14 notice, see [`PRIVACY.md`](./PRIVACY.md). For the narrower disclosure covering interactive feedback telemetry (`lyse audit --interactive`, `lyse feedback --missed`), see [`docs/guide/privacy.md`](./docs/guide/privacy.md).
 
 ## Security
 

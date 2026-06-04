@@ -148,7 +148,7 @@ Severity affects:
 
 ### Per-rule options
 
-Some rules accept rule-specific options. See each rule's documentation page in [`./rules/`](./rules/) for the available options.
+Some rules accept rule-specific options. See each rule's documentation page in [`./rules/`](../rules/) for the available options.
 
 Common per-rule options:
 

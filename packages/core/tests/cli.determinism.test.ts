@@ -1,7 +1,7 @@
 /**
  * JSON determinism integration tests.
  *
- * The README + reliability.md promise that `lyse audit . --format=json` is
+ * The README + architecture/reliability.md promise that `lyse audit . --format=json` is
  * byte-identical across runs (after warm cache). These tests pin that promise.
  * Both runs disable Layer 4 (`--static-only`) so we exercise the deterministic
  * static path without needing an LLM connector.

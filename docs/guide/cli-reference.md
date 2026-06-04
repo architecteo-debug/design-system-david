@@ -331,7 +331,7 @@ lyse telemetry off      # disable telemetry (writes accepted: false)
 lyse telemetry status   # print current state
 ```
 
-Discoverable, not paraded — same posture as `npm config set send-metrics false`. See [`PRIVACY.md`](../PRIVACY.md) for the full data-flow disclosure.
+Discoverable, not paraded — same posture as `npm config set send-metrics false`. See [`PRIVACY.md`](../../PRIVACY.md) for the full data-flow disclosure.
 
 ### `lyse audit --no-telemetry`
 
@@ -423,7 +423,7 @@ console.log(result.finalScore);       // 67
 console.log(result.findings.length);  // 23
 ```
 
-See [`packages/core/README.md`](../packages/core/README.md) for the full library API.
+See [`packages/core/README.md`](../../packages/core/README.md) for the full library API.
 
 ## Known limitations
 

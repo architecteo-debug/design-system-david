@@ -135,7 +135,7 @@ Run `lyse fix` to apply codemods in one shot (5 rules are auto-fixable; clean gi
 
 ## What's next
 
-- Browse [the rules](./rules/) to see what's enforced.
+- Browse [the rules](../rules/) to see what's enforced.
 - Read [the Health Score formula](./health-score.md) to understand the equal-weight mean and renormalization.
 - Read [the FAQ](./faq.md) for common questions.
 - If something doesn't work, see [troubleshooting](./troubleshooting.md) or [open an issue](https://github.com/lyse-labs/lyse/issues/new/choose).

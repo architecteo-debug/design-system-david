@@ -74,7 +74,7 @@ function statusSummary(rows: readonly SubAxisRecord[]): string {
   return [
     `**${rows.length} sub-axes total** — stable: ${counts.stable} · experimental: ${counts.experimental} · disabled: ${counts.disabled}`,
     "",
-    "Only sub-axes with `status: stable` contribute to the Health Score by default. Promotion gate: N ≥ 30 labeled samples AND Wilson 95 % lower bound ≥ 0.90 on recall. See [`docs/reliability.md`](./reliability.md) for methodology.",
+    "Only sub-axes with `status: stable` contribute to the Health Score by default. Promotion gate: N ≥ 30 labeled samples AND Wilson 95 % lower bound ≥ 0.90 on recall. See [`docs/architecture/reliability.md`](./reliability.md) for methodology.",
     "",
   ].join("\n");
 }
@@ -107,8 +107,8 @@ const perRuleSloMd = [
   "",
 ].join("\n");
 
-await writeFile(resolve(root, "docs/sub-axes.md"), subAxesMd, "utf8");
-await writeFile(resolve(root, "docs/per-rule-slo.md"), perRuleSloMd, "utf8");
+await writeFile(resolve(root, "docs/architecture/sub-axes.md"), subAxesMd, "utf8");
+await writeFile(resolve(root, "docs/architecture/per-rule-slo.md"), perRuleSloMd, "utf8");
 
-console.log(`wrote docs/sub-axes.md (${sortedSubAxes.length} sub-axes)`);
-console.log(`wrote docs/per-rule-slo.md (${sortedSubAxes.filter((s) => s.status === "stable").length} stable rules)`);
+console.log(`wrote docs/architecture/sub-axes.md (${sortedSubAxes.length} sub-axes)`);
+console.log(`wrote docs/architecture/per-rule-slo.md (${sortedSubAxes.filter((s) => s.status === "stable").length} stable rules)`);

@@ -4,7 +4,7 @@
 
 This page covers the **opt-in telemetry** that powers the per-rule precision
 calibration. For the broader privacy disclosure (BYOK LLM model, file sampling,
-audit-time data flow), see [PRIVACY.md](../PRIVACY.md) at the repository root.
+audit-time data flow), see [PRIVACY.md](../../PRIVACY.md) at the repository root.
 
 > **TL;DR.** Telemetry is **off by default**. To enable it you must answer "y"
 > to the first-run consent prompt shown by `lyse audit` *or* run
@@ -28,7 +28,7 @@ five fields**:
 | Field | Example | Notes |
 |---|---|---|
 | `ruleId` | `tokens/no-hardcoded-color` | The id of the rule that fired, from the public manifest. |
-| `subAxisId` | `tokens.color` (or `unmapped`) | The sub-axis the rule maps to in the [sub-axes catalogue](./sub-axes.md). |
+| `subAxisId` | `tokens.color` (or `unmapped`) | The sub-axis the rule maps to in the [sub-axes catalogue](../architecture/sub-axes.md). |
 | `verdict` | `valid` / `invalid` / `skipped` | Your verdict in the interactive review. (`/v1/missed-finding` carries `missed` instead.) |
 | `repoBucket` | `abcd1234deadbeef` | A 16-char HMAC-SHA256 of `(remote_origin_url, rotating_salt)`. CJEU Breyer-clean. |
 | `signed` | `false` | Whether the event was signed by an ed25519 license key. Signed events carry a higher manifest weight (×1.0 vs ×0.1 anti-spam). |
@@ -178,7 +178,7 @@ from `api.getlyse.com`.
 
 `lyse audit` still talks to **your** LLM provider if you have one
 configured — that flow is BYOK and documented in
-[`PRIVACY.md`](../PRIVACY.md) at the repository root. Lyse Labs never
+[`PRIVACY.md`](../../PRIVACY.md) at the repository root. Lyse Labs never
 sees that traffic; it goes from your machine directly to the provider
 endpoint you set in `.lyse.yaml`. If you want zero outbound
 audit traffic at all, run `lyse audit --static-only` (forces every LLM
@@ -203,7 +203,7 @@ already opted in).
 ### 4. What does the LLM see during a `lyse audit`?
 
 This is a separate flow from telemetry — see
-[`PRIVACY.md`](../PRIVACY.md) at the repository root for the full
+[`PRIVACY.md`](../../PRIVACY.md) at the repository root for the full
 breakdown. In short: your LLM provider (BYOK — Anthropic, OpenAI,
 OpenRouter, Ollama, or your IDE's host LLM) receives a
 privacy-filtered sample of your codebase capped at 200 KB: 8–15
@@ -255,7 +255,7 @@ recall claims become independently verifiable.
 ## Changes to this policy
 
 This file is checked into the public repository at
-[`docs/privacy.md`](https://github.com/lyse-labs/lyse/blob/main/docs/privacy.md).
+[`docs/guide/privacy.md`](https://github.com/lyse-labs/lyse/blob/main/docs/guide/privacy.md).
 Every change is auditable from the git history. If we ever start collecting
 a sixth field, this file (and the confidence manifest)
 will be updated in the same commit.

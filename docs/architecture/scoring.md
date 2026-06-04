@@ -132,7 +132,7 @@ Recorded in the result with `severity: "off"` but excluded from the severity cou
 
 ## Score's verbal interpretation
 
-Documented in [`health-score.md`](../health-score.md) for users; reproduced here for engine context:
+Documented in [`health-score.md`](../guide/health-score.md) for users; reproduced here for engine context:
 
 | Score | Reading |
 |---|---|
@@ -146,6 +146,6 @@ These are not formal thresholds in code — they're communication aids.
 
 ## See also
 
-- [`health-score.md`](../health-score.md) — user-facing formula documentation.
+- [`health-score.md`](../guide/health-score.md) — user-facing formula documentation.
 - [`rules-engine.md`](./rules-engine.md) — how findings are produced.
 - `packages/core/src/scorer.ts` — implementation.

@@ -26,7 +26,7 @@ Rule output appears in:
 
 ## How rules score
 
-Each rule contributes findings on one axis. Per-axis scores are computed by the scorer (`packages/core/src/scorer.ts`) — see [the Health Score page](../health-score.md) for the full formula.
+Each rule contributes findings on one axis. Per-axis scores are computed by the scorer (`packages/core/src/scorer.ts`) — see [the Health Score page](../guide/health-score.md) for the full formula.
 
 ## Disabling a rule
 

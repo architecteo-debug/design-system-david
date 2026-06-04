@@ -6,7 +6,7 @@
 
 **12 sub-axes total** — stable: 0 · experimental: 12 · disabled: 0
 
-Only sub-axes with `status: stable` contribute to the Health Score by default. Promotion gate: N ≥ 30 labeled samples AND Wilson 95 % lower bound ≥ 0.90 on recall. See [`docs/reliability.md`](./reliability.md) for methodology.
+Only sub-axes with `status: stable` contribute to the Health Score by default. Promotion gate: N ≥ 30 labeled samples AND Wilson 95 % lower bound ≥ 0.90 on recall. See [`docs/architecture/reliability.md`](./reliability.md) for methodology.
 
 | ID | Axis | Name | Status | Precision (LB) | Recall (LB) | In Score |
 |---|---|---|---|---|---|---|

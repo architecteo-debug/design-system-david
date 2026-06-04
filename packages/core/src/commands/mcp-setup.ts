@@ -26,7 +26,7 @@ export async function runMcpSetup(opt: McpSetupOptions): Promise<void> {
 
   if (!hasCursor && !hasClaude) {
     throw new Error(
-      "No IDE detected (.cursor/ or .mcp.json). Configure manually — see docs/mcp-server.md."
+      "No IDE detected (.cursor/ or .mcp.json). Configure manually — see docs/guide/mcp-server.md."
     );
   }
 

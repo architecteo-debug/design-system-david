@@ -17,7 +17,7 @@ import type { AxisName, AxisScore, Finding, Severity } from "./types.js";
  * — explicitly NOT a fancy per-axis weighting, which is indefensible publicly.
  *
  * K was fit via least-squares on the 8-repo calibration corpus described in
- * `docs/calibration.md`. The fitted optimum is K=0 (rounded to 0.1 from
+ * `docs/architecture/calibration.md`. The fitted optimum is K=0 (rounded to 0.1 from
  * 0.048): on this corpus the rate term is already the binding constraint,
  * and any positive cap pushes scores further below expert labels. Pinning
  * K=0 makes the cap a no-op (cap=100 always) — kept as a structural
@@ -27,7 +27,7 @@ import type { AxisName, AxisScore, Finding, Severity } from "./types.js";
 const SEVERITY_WEIGHT: Record<Severity, number> = { error: 4, warning: 2, info: 1 };
 
 // SCORING_K calibrated 2026-05-23 via least-squares.
-// LOO MAE: 10.36 pts (target <= 8). See `docs/calibration.md`.
+// LOO MAE: 10.36 pts (target <= 8). See `docs/architecture/calibration.md`.
 export const SCORING_K = 0;
 
 const AXIS_ORDER: AxisName[] = ["tokens", "a11y", "components", "stories", "ai-surface"];

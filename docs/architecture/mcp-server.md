@@ -2,7 +2,7 @@
 
 How the Lyse MCP server is wired internally.
 
-> For user-facing MCP setup, see [`docs/mcp-server.md`](../mcp-server.md).
+> For user-facing MCP setup, see [`docs/guide/mcp-server.md`](../guide/mcp-server.md).
 > This page is for contributors / extenders.
 
 ## Transport
@@ -165,7 +165,7 @@ To add a new MCP tool:
    - A `Tool` definition with `name`, `description`, `inputSchema` (JSON Schema).
    - An implementation function.
 2. Register in `server.ts` (`ListToolsRequestSchema` and `CallToolRequestSchema` handlers).
-3. Document in `docs/mcp-server.md` (user-facing).
+3. Document in `docs/guide/mcp-server.md` (user-facing).
 4. Update `packages/core/src/reporters/markdown.ts` to include the new tool in generated `AGENTS.md`.
 5. Test in `packages/core/tests/mcp/<tool-name>.test.ts`.
 
@@ -177,7 +177,7 @@ The new tool should follow the same patterns:
 
 ## See also
 
-- [`docs/mcp-server.md`](../mcp-server.md) — user-facing setup.
+- [`docs/guide/mcp-server.md`](../guide/mcp-server.md) — user-facing setup.
 - [Model Context Protocol spec](https://modelcontextprotocol.io/).
 - [`overview.md`](./overview.md) — where the MCP server fits.
 - `packages/core/src/mcp/` — implementation.

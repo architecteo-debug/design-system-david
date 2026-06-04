@@ -104,6 +104,6 @@ rules:
 
 ## See also
 
-- [Health Score](../health-score.md) — how rules combine into the final score.
-- [Configuration](../configuration.md) — `.lyse.yaml` reference.
+- [Health Score](../guide/health-score.md) — how rules combine into the final score.
+- [Configuration](../guide/configuration.md) — `.lyse.yaml` reference.
 - [Contributing](../../CONTRIBUTING.md) — how to add or refine rules.

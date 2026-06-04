@@ -4,13 +4,13 @@
 
 Start here if you want to use Lyse on your codebase.
 
-- [Getting started](./getting-started.md) — `npm create lyse@latest`, first audit, reading the output.
-- [CLI reference](./cli-reference.md) — all commands, flags, environment variables.
-- [MCP server](./mcp-server.md) — wire Lyse into Cursor, Claude Code, Codex.
-- [Configuration](./configuration.md) — `.lyse.yaml` reference.
-- [Health Score](./health-score.md) — the formula, axes, edge cases.
-- [FAQ](./faq.md) — common questions.
-- [Troubleshooting](./troubleshooting.md) — common errors and fixes.
+- [Getting started](./guide/getting-started.md) — `npm create lyse@latest`, first audit, reading the output.
+- [CLI reference](./guide/cli-reference.md) — all commands, flags, environment variables.
+- [MCP server](./guide/mcp-server.md) — wire Lyse into Cursor, Claude Code, Codex.
+- [Configuration](./guide/configuration.md) — `.lyse.yaml` reference.
+- [Health Score](./guide/health-score.md) — the formula, axes, edge cases.
+- [FAQ](./guide/faq.md) — common questions.
+- [Troubleshooting](./guide/troubleshooting.md) — common errors and fixes.
 
 ## Rules
 

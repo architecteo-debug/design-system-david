@@ -224,7 +224,7 @@ export async function auditDirectory(repoRoot: string, flags?: AuditFlags): Prom
   // Keep the raw source per relative file path so we can apply inline
   // suppression directives (`// lyse-disable-next-line <ruleId>`) AFTER
   // runRules emits findings. Without this map, the directives — promised in
-  // docs/configuration.md — would silently no-op.
+  // docs/guide/configuration.md — would silently no-op.
   const fileContents = new Map<string, string>();
   let parseErrorCount = 0;
 

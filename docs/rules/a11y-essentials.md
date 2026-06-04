@@ -131,4 +131,4 @@ rules:
 
 - [`eslint-plugin-jsx-a11y`](https://github.com/jsx-eslint/eslint-plugin-jsx-a11y) — the underlying rules wrapped here.
 - [W3C WAI Easy Checks](https://www.w3.org/WAI/test-evaluate/preliminary/).
-- [Health Score](../health-score.md) — how rules combine into the final score.
+- [Health Score](../guide/health-score.md) — how rules combine into the final score.

@@ -46,7 +46,7 @@ The trend matters more than the absolute number.
 
 **No.** The CLI is fully local. Source is parsed, scored, and reported on your machine. Nothing is sent anywhere.
 
-If you opt in to telemetry — by answering "y" to the first-run prompt on `lyse audit` or by running `lyse telemetry on` — Lyse sends anonymous metadata: an anonymous repo bucket fingerprint and the score. No file contents, no paths, no identifiers. Consent is persisted to `~/.lyse/consent.json` and can be revoked at any time with `lyse telemetry off`. See [`PRIVACY.md`](../PRIVACY.md).
+If you opt in to telemetry — by answering "y" to the first-run prompt on `lyse audit` or by running `lyse telemetry on` — Lyse sends anonymous metadata: an anonymous repo bucket fingerprint and the score. No file contents, no paths, no identifiers. Consent is persisted to `~/.lyse/consent.json` and can be revoked at any time with `lyse telemetry off`. See [`PRIVACY.md`](../../PRIVACY.md).
 
 ## What frameworks does it support?
 
@@ -68,7 +68,7 @@ Lyse is free open source under AGPLv3 + Commercial dual license. The CLI and the
 
 ## Why AGPLv3?
 
-To prevent AWS-style rebundling of the engine as a hosted service without contributing back. If you want to embed Lyse in a closed-source commercial product, see [`COMMERCIAL.md`](../COMMERCIAL.md).
+To prevent AWS-style rebundling of the engine as a hosted service without contributing back. If you want to embed Lyse in a closed-source commercial product, see [`COMMERCIAL.md`](../../COMMERCIAL.md).
 
 For everyday OSS use (CLI, CI, internal tooling), AGPLv3 has no practical difference from MIT.
 
@@ -219,7 +219,7 @@ Paris, France.
 
 ## Is there a commercial offering?
 
-The free OSS tool is what Lyse offers publicly today. For closed-source embedding under a commercial license, see [`COMMERCIAL.md`](../COMMERCIAL.md).
+The free OSS tool is what Lyse offers publicly today. For closed-source embedding under a commercial license, see [`COMMERCIAL.md`](../../COMMERCIAL.md).
 
 ## I have a question that's not answered here.
 

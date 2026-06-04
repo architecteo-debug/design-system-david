@@ -54,7 +54,7 @@ import { runBenchPack } from "./commands/bench-pack.js";
 import type { TerminalOpts } from "./reporters/terminal-format.js";
 
 function computeTerminalOpts(
-  args: { quiet: boolean; verbose: boolean; "no-color": boolean; output?: string },
+  args: { quiet: boolean; verbose: boolean; "no-color": boolean; output?: string | undefined },
   isTTY: boolean,
   fileCount: number,
   durationMs: number,
@@ -163,12 +163,12 @@ function applyGlobalFlags(args: Record<string, unknown>): void {
 // even when citty routes directly to the subcommand's run() without executing
 // the parent command's run().
 const GLOBAL_FLAGS = {
-  yes: { type: "boolean" as const, description: "Accept all defaults (no prompts)" },
-  "no-prompt": { type: "boolean" as const, description: "Refuse prompts; error on missing input" },
-  "no-color": { type: "boolean" as const, description: "Disable ANSI color output" },
-  quiet: { type: "boolean" as const, description: "Suppress informational output" },
+  yes: { type: "boolean" as const, default: false as boolean, description: "Accept all defaults (no prompts)" },
+  "no-prompt": { type: "boolean" as const, default: false as boolean, description: "Refuse prompts; error on missing input" },
+  "no-color": { type: "boolean" as const, default: false as boolean, description: "Disable ANSI color output" },
+  quiet: { type: "boolean" as const, default: false as boolean, description: "Suppress informational output" },
   config: { type: "string" as const, description: "Path to a config file (overrides .lyse.yaml discovery)" },
-} as const;
+};
 
 // ---------------------------------------------------------------------------
 // Subcommands
@@ -438,7 +438,7 @@ const auditCommand = defineCommand({
     // ~/.lyse/profile.json already records a decision. `syncPendingEmail`
     // runs always (incl. non-TTY) to retry any captured-but-undelivered email.
     if (promptsAllowed) {
-      await maybePromptForEmail({ yes: args.yes === true });
+      await maybePromptForEmail({ yes: Boolean(args.yes) });
     }
     await syncPendingEmail();
 
@@ -451,9 +451,9 @@ const auditCommand = defineCommand({
       const choice = await showActionMenu({ autoFixableCount, detectedIDE });
 
       if (choice === "fix") {
-        await runFix({ cwd: repoRoot, autoApprove: args.yes === true });
+        await runFix({ cwd: repoRoot, autoApprove: Boolean(args.yes) });
       } else if (choice === "mcp-setup") {
-        await runMcpSetup({ cwd: repoRoot, autoApprove: args.yes === true });
+        await runMcpSetup({ cwd: repoRoot, autoApprove: Boolean(args.yes) });
       }
     } else if (wantsFeedback) {
       // --interactive mode: skip the action menu and go straight to per-finding
@@ -646,7 +646,7 @@ const mcpCommand = defineCommand({
       async run({ args }) {
         applyGlobalFlags(args);
         const { resolve } = await import("node:path");
-        const yes = args.yes === true;
+        const yes = Boolean(args.yes);
         const opts = {
           cwd: resolve(String(args.path ?? ".")),
           autoApprove: yes,
@@ -788,7 +788,7 @@ const initCommand = defineCommand({
       async () => runInit({
         cwd: resolve(args.path ?? "."),
         firstRun: args["first-run"],
-        yes: args.yes === true,
+        yes: Boolean(args.yes),
       }),
     );
   },
@@ -807,7 +807,7 @@ const feedbackCommand = defineCommand({
   async run({ args }) {
     applyGlobalFlags(args);
     const cwd = resolve(process.cwd());
-    const autoConfirm = args.yes === true;
+    const autoConfirm = Boolean(args.yes);
     const subAxisId = typeof args["sub-axis"] === "string" ? args["sub-axis"] : undefined;
     const fbArgs: Parameters<typeof feedbackMissed>[0] = {
       cwd,

@@ -27,7 +27,7 @@ CLI output (terminal-friendly) — or `--format=json` / `--format=sarif` for mac
 
 ## License
 
-AGPL-3.0-only OR Commercial. See https://github.com/lyse-labs/lyse.
+© 2026 Lyse Labs. Dual-licensed: AGPL-3.0-only OR Commercial. See https://github.com/lyse-labs/lyse.
 
 ## Privacy
 

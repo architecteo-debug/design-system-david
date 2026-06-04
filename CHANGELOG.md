@@ -5,9 +5,18 @@ All notable changes to Lyse will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.1.0-alpha.2] — 2026-06-04
 
-First public release.
+First public release on npm under the scoped name **`@lyse-labs/lyse`**.
+The unscoped `lyse` package name on npm was previously claimed by another
+publisher and is in tombstone state, so installs use the scoped form:
+
+    npx @lyse-labs/lyse audit
+    npm install -g @lyse-labs/lyse
+
+The CLI binary itself is still invoked as `lyse` after install. The
+companion scaffolding package `create-lyse` keeps its unscoped name so
+that `npm create lyse@latest` continues to work as a one-shot bootstrap.
 
 ### Added
 

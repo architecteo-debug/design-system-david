@@ -156,3 +156,7 @@ Telemetry is **opt-in only**. The CLI shows a one-time prompt on first audit (de
 ## Security
 
 To report vulnerabilities, see [`SECURITY.md`](./SECURITY.md).
+
+---
+
+© 2026 Lyse Labs.

@@ -16,14 +16,14 @@
     "release:check": "pnpm -F lyse exec tsx ../../scripts/release-check.ts"
   },
   "devDependencies": {
-    "@anthropic-ai/sdk": "^0.30.0",
+    "@anthropic-ai/sdk": "^0.100.1",
     "@eslint/js": "^9.13.0",
-    "@types/node": "22.7.5",
-    "eslint": "9.13.0",
-    "prettier": "3.3.3",
+    "@types/node": "22.19.19",
+    "eslint": "9.39.4",
+    "prettier": "3.8.3",
     "typescript": "6.0.3",
     "typescript-eslint": "^8.60.1",
     "vitest": "4.1.8",
-    "yaml": "2.6.0"
+    "yaml": "2.9.0"
   }
 }

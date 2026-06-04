@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { spawn } from "node:child_process";
 
-const args = ["--yes", "--package", "lyse@latest", "lyse", "init", "--first-run"];
+const args = ["--yes", "--package", "@lyse-labs/lyse@alpha", "lyse", "init", "--first-run"];
 const child = spawn("npx", args, { stdio: "inherit" });
 child.on("exit", (code) => process.exit(code ?? 0));
 child.on("error", (err) => {

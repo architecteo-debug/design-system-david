@@ -15,10 +15,10 @@ import { writeAgentsMd } from "./init-write-agents-md.js";
 
 export interface InitOptions {
   cwd: string;
-  firstRun?: boolean;
-  yes?: boolean;
+  firstRun?: boolean | undefined;
+  yes?: boolean | undefined;
   /** Skip Node.js version check (used in tests running on Node < 22). */
-  skipNodeCheck?: boolean;
+  skipNodeCheck?: boolean | undefined;
 }
 
 export async function runInit(opt: InitOptions): Promise<void> {

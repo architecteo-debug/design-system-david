@@ -34,21 +34,21 @@ export interface FixOptions {
   /** Absolute path to the repository root. */
   cwd: string;
   /** Dry-run mode: compute what would be done but don't write or commit. */
-  dryRun?: boolean;
+  dryRun?: boolean | undefined;
   /** Enable interactive prompts (used by Task 18 wizard). */
-  interactive?: boolean;
+  interactive?: boolean | undefined;
   /** Minimum confidence floor; defaults to "high". */
-  confidence?: Confidence;
+  confidence?: Confidence | undefined;
   /** Limit fixes to a specific rule ID. */
-  rule?: string;
+  rule?: string | undefined;
   /** Override Guard 2 and allow running on a dirty working tree. */
-  forceOnDirty?: boolean;
+  forceOnDirty?: boolean | undefined;
   /** Run the test suite after each rule batch and revert on failure (Guard 6). */
-  verifyWithTests?: boolean;
+  verifyWithTests?: boolean | undefined;
   /** Override the branch name (useful for tests). */
-  branch?: string;
+  branch?: string | undefined;
   /** Skip interactive prompts (used in tests and CI). */
-  autoApprove?: boolean;
+  autoApprove?: boolean | undefined;
 }
 
 export interface RuleResult {
